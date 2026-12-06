@@ -1,0 +1,16 @@
+# Python virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Compiled C++ files
+*.o
+*.out
+*.exe
+
+# macOS files
+.DS_Store
+# C++ build artifacts
+*.dSYM/
+CPP/Basics/hello
