@@ -5,3 +5,16 @@ user_input
 user_input_getline
 variable_change
 variables
+# Compiled C++ executables
+arithmetic_operators
+comparison_operators
+even_odd_checker
+grade_calculator
+logical_operators
+modulus
+nested_if
+operator_precedence
+pass_fail
+simple_calculator
+student_result
+switch_calculator
