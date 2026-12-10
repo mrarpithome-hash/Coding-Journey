@@ -14,3 +14,13 @@ __pycache__/
 # C++ build artifacts
 *.dSYM/
 CPP/Basics/hello
+# Day 4 compiled C++ executables
+CPP/Basics/do_while_loop
+CPP/Basics/for_loop
+CPP/Basics/inverted_triangle_pattern
+CPP/Basics/multiplication_table
+CPP/Basics/number_pattern
+CPP/Basics/square_pattern
+CPP/Basics/sum_n_numbers
+CPP/Basics/triangle_pattern
+CPP/Basics/while_loop
