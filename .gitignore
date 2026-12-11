@@ -24,3 +24,11 @@ CPP/Basics/square_pattern
 CPP/Basics/sum_n_numbers
 CPP/Basics/triangle_pattern
 CPP/Basics/while_loop
+# C++ compiled executables
+CPP/Basics/count_digits
+CPP/Basics/factorial
+CPP/Basics/inverted_pyramid_pattern
+CPP/Basics/multiplication_table_loop
+CPP/Basics/number_triangle
+CPP/Basics/pyramid_pattern
+CPP/Basics/right_aligned_triangle
